@@ -1,0 +1,40 @@
+.business-types__layout {
+  display: grid;
+  gap: 2.5rem;
+}
+
+@media (min-width: 900px) {
+  .business-types__layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: start;
+    gap: 3rem;
+  }
+}
+
+.business-types__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .business-types__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.business-types__card {
+  padding: 1.5rem;
+}
+
+.business-types__card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--accent-deep);
+}
+
+.business-types__card p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
